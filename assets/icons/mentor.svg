@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+  <rect x="1" y="1" width="22" height="22" rx="5.5" fill="#1A1A1A" stroke="#FFD700" stroke-width="1.25"/>
+  <!-- Mentor head -->
+  <circle cx="10.5" cy="8.6" r="2.6" fill="#FFD700" fill-opacity="0.22" stroke="#FFD700" stroke-width="1.5"/>
+  <!-- Shoulders -->
+  <path d="M5.6 17.8C5.8 14.8 7.8 13.4 10.5 13.4C13.2 13.4 15.2 14.8 15.4 17.8" stroke="#FFD700" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Leadership star -->
+  <path d="M17.2 5.8L17.9 7.3L19.5 7.5L18.3 8.6L18.6 10.2L17.2 9.4L15.8 10.2L16.1 8.6L14.9 7.5L16.5 7.3L17.2 5.8Z" fill="#00E676"/>
+</svg>

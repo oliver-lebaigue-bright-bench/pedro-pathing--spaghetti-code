@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+  <rect x="1" y="1" width="22" height="22" rx="5.5" fill="#1A1A1A" stroke="#FFD700" stroke-width="1.25"/>
+  <!-- Antenna -->
+  <path d="M12 5.5V8" stroke="#FFD700" stroke-width="1.5" stroke-linecap="round"/>
+  <circle cx="12" cy="4.8" r="1.2" fill="#00E676"/>
+  <!-- Robot Head -->
+  <rect x="6" y="8" width="12" height="10" rx="2.5" fill="#FFD700" fill-opacity="0.16" stroke="#FFD700" stroke-width="1.5"/>
+  <!-- Ears -->
+  <path d="M4.2 11.5V14.5M19.8 11.5V14.5" stroke="#FFD700" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Eyes -->
+  <circle cx="9.5" cy="12" r="1.3" fill="#00E676"/>
+  <circle cx="14.5" cy="12" r="1.3" fill="#00E676"/>
+  <!-- Mouth grid -->
+  <path d="M9.5 15.4H14.5" stroke="#FFD700" stroke-width="1.4" stroke-linecap="round"/>
+</svg>

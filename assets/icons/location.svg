@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+  <rect x="1" y="1" width="22" height="22" rx="5.5" fill="#1A1A1A" stroke="#FFD700" stroke-width="1.25"/>
+  <!-- Roof / Pediment -->
+  <path d="M4.8 9.6L12 5.4L19.2 9.6H4.8Z" fill="#FFD700" fill-opacity="0.22" stroke="#FFD700" stroke-width="1.4" stroke-linejoin="round"/>
+  <!-- Building columns -->
+  <path d="M7 9.8V16.8M10.3 9.8V16.8M13.7 9.8V16.8M17 9.8V16.8" stroke="#E2E8F0" stroke-width="1.4" stroke-linecap="round"/>
+  <!-- Base steps -->
+  <path d="M4.8 17.6H19.2" stroke="#FFD700" stroke-width="1.6" stroke-linecap="round"/>
+</svg>

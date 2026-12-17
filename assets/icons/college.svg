@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+  <rect x="1" y="1" width="22" height="22" rx="5.5" fill="#1A1A1A" stroke="#FFD700" stroke-width="1.25"/>
+  <!-- Mortarboard top -->
+  <path d="M12 6L4.8 9.6L12 13.2L19.2 9.6L12 6Z" fill="#FFD700" fill-opacity="0.22" stroke="#FFD700" stroke-width="1.5" stroke-linejoin="round"/>
+  <!-- Cap base -->
+  <path d="M7.5 11.2V15.2C7.5 16.4 9.5 17.5 12 17.5C14.5 17.5 16.5 16.4 16.5 15.2V11.2" stroke="#E2E8F0" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Tassel -->
+  <path d="M18.5 10V15.2" stroke="#FFD700" stroke-width="1.4" stroke-linecap="round"/>
+  <circle cx="18.5" cy="15.8" r="1" fill="#00E676"/>
+</svg>

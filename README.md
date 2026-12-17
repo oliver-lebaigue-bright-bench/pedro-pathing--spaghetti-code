@@ -16,7 +16,7 @@
 <!-- Action & Status Badges -->
 <a href="https://github.com/oliver-lebaigue-bright-bench/pedro-pathing--spaghetti-code"><img src="https://img.shields.io/badge/FTC%20Season-2026--2027%20BIOBUZZ-FFD700?style=for-the-badge&logo=first&logoColor=black" alt="FTC Season" height="38" /></a>
 <a href="FINANCES.md"><img src="https://img.shields.io/badge/Finances-Budget_%26_Sponsors-00E676?style=for-the-badge&logo=google-sheets&logoColor=black" alt="Finances" height="38" /></a>
-<a href="mailto:oliverlebaigue@gmail.com"><img src="https://img.shields.io/badge/Contact-Email_Us-blue?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact Email" height="38" /></a>
+<a href="mailto:oliverlebaigue@gmail.com"><img src="https://img.shields.io/badge/Contact-Email_Us-blue?style=for-the-badge" alt="Contact Email" height="38" /></a>
 <a href="#sponsors-and-support-us"><img src="https://img.shields.io/badge/Status-Rookie_Team-orange?style=for-the-badge" alt="Status" height="38" /></a>
 
 <br/><br/>
@@ -38,13 +38,13 @@
 
 <br/>
 
-### 🍝 Who We Are
+### <img src="assets/icons/spaghetti.svg" width="22" height="22" alt="Spaghetti" /> Who We Are
 
 Founded in 2026, **Team 39068 "Spaghetti code"** is a student-led robotics team based at **Pembrokeshire College** in Wales, UK. As a team composed heavily of passionate student programmers, engineers, and makers, our name pays homage to software development culture with a touch of humor!
 
 2026–2027 marks our **Rookie Year** competing in the FIRST Tech Challenge.
 
-> **💡 Rookie Journey:** As a rookie team built from the ground up by students, we are actively developing our custom software stack—integrating motion profiling, computer vision, closed-loop motor control, and live telemetry streaming.
+> <img src="assets/icons/lightbulb.svg" width="18" height="18" alt="Idea" /> **Rookie Journey:** As a rookie team built from the ground up by students, we are actively developing our custom software stack—integrating motion profiling, computer vision, closed-loop motor control, and live telemetry streaming.
 
 ---
 
@@ -53,7 +53,7 @@ Founded in 2026, **Team 39068 "Spaghetti code"** is a student-led robotics team 
 
 <br/>
 
-### 🤖 Robot Hardware Architecture
+### <img src="assets/icons/robot.svg" width="22" height="22" alt="Robot" /> Robot Hardware Architecture
 
 | Subsystem | Hardware Specs & Implementation |
 | :--- | :--- |
@@ -63,7 +63,7 @@ Founded in 2026, **Team 39068 "Spaghetti code"** is a student-led robotics team 
 | **Sensors** | Motor-integrated wheel encoders + **Logitech C270 Webcam** for computer vision. |
 | **Control System** | REV Control Hub + REV Driver Hub. |
 
-> **⚠️ Expansion Rule Compliance:** The roller intake mechanism starts folded vertically to fit inside the standard 18" $\times$ 18" $\times$ 18" FTC sizing cube. Upon match start, a servo releases/deploys the intake outward for game element acquisition.
+> <img src="assets/icons/warning.svg" width="18" height="18" alt="Warning" /> **Expansion Rule Compliance:** The roller intake mechanism starts folded vertically to fit inside the standard 18" $\times$ 18" $\times$ 18" FTC sizing cube. Upon match start, a servo releases/deploys the intake outward for game element acquisition.
 
 ---
 
@@ -72,7 +72,7 @@ Founded in 2026, **Team 39068 "Spaghetti code"** is a student-led robotics team 
 
 <br/>
 
-### 💻 Core Software Stack
+### <img src="assets/icons/software.svg" width="22" height="22" alt="Software" /> Core Software Stack
 
 Our codebase is built on Java using the official FTC SDK and integrates modern robotics control software:
 
@@ -89,7 +89,7 @@ Our codebase is built on Java using the official FTC SDK and integrates modern r
 
 <br/>
 
-### 🎮 Driver Mappings (`Gamepad 1`)
+### <img src="assets/icons/gamepad.svg" width="22" height="22" alt="Gamepad" /> Driver Mappings (`Gamepad 1`)
 
 TeleOp is mapped for single-driver operation on **Gamepad 1** (`HumanDrivenOpMode`):
 
@@ -105,7 +105,7 @@ TeleOp is mapped for single-driver operation on **Gamepad 1** (`HumanDrivenOpMod
 
 ---
 
-<!-- 🔥 FUTURE ROADMAP SECTION 🔥 -->
+<!-- FUTURE ROADMAP SECTION -->
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=1a1a1a&height=70&text=ROBOT%20AND%20SOFTWARE%20ROADMAP&fontSize=24&fontColor=FFD700&stroke=FFD700&strokeWidth=1" width="100%" alt="Future Roadmap Header" />
@@ -119,7 +119,7 @@ TeleOp is mapped for single-driver operation on **Gamepad 1** (`HumanDrivenOpMod
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🏎️ Mecanum Drivetrain Upgrade</h3>
+      <h3 align="center"><img src="assets/icons/drivetrain.svg" width="22" height="22" alt="Drivetrain" /> Mecanum Drivetrain Upgrade</h3>
       <div align="center">
         <img src="https://img.shields.io/badge/Status-Seeking_Sponsors-orange?style=flat-square&labelColor=1a1a1a" alt="Status" />
       </div>
@@ -127,7 +127,7 @@ TeleOp is mapped for single-driver operation on **Gamepad 1** (`HumanDrivenOpMod
       Transitioning from differential Tank Drive to a 4-wheel Mecanum drive system to unlock omnidirectional holonomic movement on the field.
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">📍 Pedro Pathing Integration</h3>
+      <h3 align="center"><img src="assets/icons/pathing.svg" width="22" height="22" alt="Pathing" /> Pedro Pathing Integration</h3>
       <div align="center">
         <img src="https://img.shields.io/badge/Status-In_Infrastructure_Dev-FFD700?style=flat-square&labelColor=1a1a1a" alt="Status" />
       </div>
@@ -137,7 +137,7 @@ TeleOp is mapped for single-driver operation on **Gamepad 1** (`HumanDrivenOpMod
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3 align="center">🎯 Dedicated Odometry Sensors</h3>
+      <h3 align="center"><img src="assets/icons/odometry.svg" width="22" height="22" alt="Odometry" /> Dedicated Odometry Sensors</h3>
       <div align="center">
         <img src="https://img.shields.io/badge/Status-Hardware_Planned-blue?style=flat-square&labelColor=1a1a1a" alt="Status" />
       </div>
@@ -145,7 +145,7 @@ TeleOp is mapped for single-driver operation on **Gamepad 1** (`HumanDrivenOpMod
       Integrating gobilda Pinpoint Odometry Computer or SparkFun OTOS sensors for millimeter-level positional tracking during autonomous mode.
     </td>
     <td width="50%" valign="top">
-      <h3 align="center">👁️ Advanced Multi-Blob Vision</h3>
+      <h3 align="center"><img src="assets/icons/vision.svg" width="22" height="22" alt="Vision" /> Advanced Multi-Blob Vision</h3>
       <div align="center">
         <img src="https://img.shields.io/badge/Status-Testing-00E676?style=flat-square&labelColor=1a1a1a" alt="Status" />
       </div>
@@ -164,7 +164,7 @@ TeleOp is mapped for single-driver operation on **Gamepad 1** (`HumanDrivenOpMod
 
 <br/>
 
-### 📲 Deployment Steps
+### <img src="assets/icons/deploy.svg" width="22" height="22" alt="Deploy" /> Deployment Steps
 
 1. **Clone the Repository**:
    ```bash
@@ -183,12 +183,12 @@ TeleOp is mapped for single-driver operation on **Gamepad 1** (`HumanDrivenOpMod
 
 As a **rookie team with limited funds**, we are immensely grateful to our founding supporters and sponsors:
 
-* 🛠️ **[iFixit](https://www.ifixit.com/)** – Tooling, repair equipment, and hardware support.
-* 🎓 **[Pembrokeshire College](https://www.pembrokeshire.ac.uk/)** – Educational backing, workspace, and sponsorship.
+* <img src="assets/icons/tools.svg" width="18" height="18" alt="Tools" /> **[iFixit](https://www.ifixit.com/)** – Tooling, repair equipment, and hardware support.
+* <img src="assets/icons/college.svg" width="18" height="18" alt="College" /> **[Pembrokeshire College](https://www.pembrokeshire.ac.uk/)** – Educational backing, workspace, and sponsorship.
 
-> **📢 Support Team 39068!** We are actively seeking sponsors and community partners to help us fund hardware upgrades. If you would like to support our rookie team, please get in touch at [oliverlebaigue@gmail.com](mailto:oliverlebaigue@gmail.com)!
+> <img src="assets/icons/megaphone.svg" width="18" height="18" alt="Support" /> **Support Team 39068!** We are actively seeking sponsors and community partners to help us fund hardware upgrades. If you would like to support our rookie team, please get in touch at [oliverlebaigue@gmail.com](mailto:oliverlebaigue@gmail.com)!
 > 
-> 📊 **Financial Documentation:** Check out our comprehensive [Financial Documentation (FINANCES.md)](FINANCES.md) for our itemized seasonal budget, sponsorship tiers, confirmed funding, and procurement workflows.
+> <img src="assets/icons/chart.svg" width="18" height="18" alt="Finances" /> **Financial Documentation:** Check out our comprehensive [Financial Documentation (FINANCES.md)](FINANCES.md) for our itemized seasonal budget, sponsorship tiers, confirmed funding, and procurement workflows.
 
 ---
 
@@ -198,8 +198,8 @@ As a **rookie team with limited funds**, we are immensely grateful to our foundi
 <br/>
 
 ### Team Leads
-* 👩‍🏫 **Alison Whitehurst** – Team Lead
-* 👨‍🏫 **[Eben Sky](https://github.com/skyeben)** – Team Lead
+* <img src="assets/icons/mentor.svg" width="18" height="18" alt="Team Lead" /> **Alison Whitehurst** – Team Lead
+* <img src="assets/icons/mentor.svg" width="18" height="18" alt="Team Lead" /> **[Eben Sky](https://github.com/skyeben)** – Team Lead
 
 ### Student Roster
 | Student                                                       | Role(s) |
@@ -221,13 +221,13 @@ As a **rookie team with limited funds**, we are immensely grateful to our foundi
 
 <br/>
 
-### ✉️ Contact & Inquiries
+### <img src="assets/icons/mail.svg" width="22" height="22" alt="Contact" /> Contact & Inquiries
 
 For sponsorship inquiries, outreach, or technical questions:
 
-* 📧 **Email**: [oliverlebaigue@gmail.com](mailto:oliverlebaigue@gmail.com)
-* 🏫 **Location**: Pembrokeshire College, Wales, United Kingdom
-* 🤖 **FIRST Team Number**: FTC 39068
+* <img src="assets/icons/email.svg" width="18" height="18" alt="Email" /> **Email**: [oliverlebaigue@gmail.com](mailto:oliverlebaigue@gmail.com)
+* <img src="assets/icons/location.svg" width="18" height="18" alt="Location" /> **Location**: Pembrokeshire College, Wales, United Kingdom
+* <img src="assets/icons/robot.svg" width="18" height="18" alt="FTC Team" /> **FIRST Team Number**: FTC 39068
 
 <br/>
 

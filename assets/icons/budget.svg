@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+  <rect x="1" y="1" width="22" height="22" rx="5.5" fill="#1A1A1A" stroke="#FFD700" stroke-width="1.25"/>
+  <!-- Coin circle -->
+  <circle cx="12" cy="12" r="6.8" fill="#FFD700" fill-opacity="0.2" stroke="#FFD700" stroke-width="1.5"/>
+  <!-- GBP Pound symbol £ -->
+  <path d="M14.4 9.2C14.1 8.1 13.2 7.5 12 7.5C10.5 7.5 9.8 8.6 9.8 10.2V16H14.6M8.6 12.2H13.4" stroke="#00E676" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

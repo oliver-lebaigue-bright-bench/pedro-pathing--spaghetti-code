@@ -24,16 +24,16 @@
 
 <br/>
 
-### 💰 Team Finances & Budget
+### <img src="assets/icons/budget.svg" width="22" height="22" alt="Budget" /> Team Finances & Budget
 
 We're **Team 39068 "Spaghetti code"**, a student-led rookie robotics team of 16 and 18-year-olds from **Pembrokeshire College** in Wales, competing in our first FIRST Tech Challenge season (**BIOBUZZ 2026–2027**)!
 
 This document is our team finance tracker where we keep tabs on what parts we need for the robot, what sponsors have helped us out with so far, and what budget we still need to raise.
 
-* 💳 **Finance Lead:** Iestyn (keeping all our spreadsheet numbers in check!)
-* 👩‍🏫 **Mentors:** Alison Whitehurst & Eben Sky
-* 🍝 **Team Manager:** Oliver lebaigue & Eli
-* 🏫 **College:** Pembrokeshire College (Wales, UK)
+* <img src="assets/icons/finance-lead.svg" width="18" height="18" alt="Finance Lead" /> **Finance Lead:** Iestyn (keeping all our spreadsheet numbers in check!)
+* <img src="assets/icons/mentor.svg" width="18" height="18" alt="Mentors" /> **Mentors:** Alison Whitehurst & Eben Sky
+* <img src="assets/icons/spaghetti.svg" width="18" height="18" alt="Team Manager" /> **Team Manager:** Oliver lebaigue & Eli
+* <img src="assets/icons/location.svg" width="18" height="18" alt="College" /> **College:** Pembrokeshire College (Wales, UK)
 
 ---
 
@@ -46,33 +46,50 @@ Here is our live finances spreadsheet showing everything we've got so far and wh
 
 | Item | Amount | Type of Item | Price | Have we got it? | Justification | Covered? | Outgoing fee | Received from |
 | :--- | :---: | :--- | :---: | :---: | :--- | :---: | :---: | :--- |
-| **FTC starter kit** | x1 | Bursary | £0.00 | ✅ yes | Core robot starter platform | ✅ yes | **£0.00** | FIRSTUK |
-| **registration fee** | x1 | financial | £399.00 | ✅ yes | Team entry into FTC 2026-2027 | ✅ yes | **£0.00** | Engineering department |
-| **Tools** | — | donation | £194.87 | ✅ yes | Precision toolkits & repair tools | ✅ yes | **£0.00** | iFixIT |
-| **Color sensor v3** | x1 | electronics | £23.99 | ❌ no | Color detection | ❌ no | **£23.99** | — |
-| **9-axis IMU** | x1 | electronics | £45.37 | ❌ no | Assist autonomous | ❌ no | **£45.37** | — |
-| **core hex motor** | x1 | electronics | £35.96 | ❌ no | core hardware for build | ❌ no | **£35.96** | — |
-| **XT30 power distribution block** | x1 | electronics | £17.39 | ❌ no | core electronics for build | ❌ no | **£17.39** | — |
-| **REV expansion hub** | x1 | electronics | £331.62 | ❌ no | core electronics for build | ❌ no | **£331.62** | — |
-| **12V NiMH Nested battery** | x2 | electronics | £58.42 | ❌ no | core electronics for build (£58.42 x 2) | ❌ no | **£116.84** | — |
-| **Ultra 90 degree gearbox** | x4 | hardware | £53.02 | ❌ no | core hardware for build (£53.02 x 4) | ❌ no | **£212.08** | — |
-| **Ultrapanetary Gearbox kit + HD hex motor** | x3 | electronics | £56.93 | ❌ no | core electronics for build (£56.93 x 3) | ❌ no | **£170.79** | — |
-| **Next year registration fee** | x1 | financial | £399.00 | ❌ no | Team entry into FTC 2027-2028 | ❌ no | **£399.00** | — |
-| **Unxepected costs** | — | contingency | — | ❌ no | Emergency funding | ❌ no | **£500.00** | — |
+| **FTC starter kit** | x1 | Bursary | £0.00 | <img src="assets/icons/check.svg" width="16" height="16" alt="Yes" /> yes | Core robot starter platform | <img src="assets/icons/check.svg" width="16" height="16" alt="Yes" /> yes | **£0.00** | FIRSTUK |
+| **registration fee** | x1 | financial | £399.00 | <img src="assets/icons/check.svg" width="16" height="16" alt="Yes" /> yes | Team entry into FTC 2026-2027 | <img src="assets/icons/check.svg" width="16" height="16" alt="Yes" /> yes | **£0.00** | Engineering department |
+| **Tools** | — | donation | £194.87 | <img src="assets/icons/check.svg" width="16" height="16" alt="Yes" /> yes | Precision toolkits & repair tools | <img src="assets/icons/check.svg" width="16" height="16" alt="Yes" /> yes | **£0.00** | iFixIT |
+| **Color sensor v3** | x1 | electronics | £23.99 | <img src="assets/icons/cross.svg" width="16" height="16" alt="No" /> no | Color detection | <img src="assets/icons/cross.svg" width="16" height="16" alt="No" /> no | **£23.99** | — |
+| **9-axis IMU** | x1 | electronics | £45.37 | <img src="assets/icons/cross.svg" width="16" height="16" alt="No" /> no | Assist autonomous | <img src="assets/icons/cross.svg" width="16" height="16" alt="No" /> no | **£45.37** | — |
+| **core hex motor** | x1 | electronics | £35.96 | <img src="assets/icons/cross.svg" width="16" height="16" alt="No" /> no | core hardware for build | <img src="assets/icons/cross.svg" width="16" height="16" alt="No" /> no | **£35.96** | — |
+| **XT30 power distribution block** | x1 | electronics | £17.39 | <img src="assets/icons/cross.svg" width="16" height="16" alt="No" /> no | core electronics for build | <img src="assets/icons/cross.svg" width="16" height="16" alt="No" /> no | **£17.39** | — |
+| **REV expansion hub** | x1 | electronics | £331.62 | <img src="assets/icons/cross.svg" width="16" height="16" alt="No" /> no | core electronics for build | <img src="assets/icons/cross.svg" width="16" height="16" alt="No" /> no | **£331.62** | — |
+| **12V NiMH Nested battery** | x2 | electronics | £58.42 | <img src="assets/icons/cross.svg" width="16" height="16" alt="No" /> no | core electronics for build (£58.42 x 2) | <img src="assets/icons/cross.svg" width="16" height="16" alt="No" /> no | **£116.84** | — |
+| **Ultra 90 degree gearbox** | x4 | hardware | £53.02 | <img src="assets/icons/cross.svg" width="16" height="16" alt="No" /> no | core hardware for build (£53.02 x 4) | <img src="assets/icons/cross.svg" width="16" height="16" alt="No" /> no | **£212.08** | — |
+| **Ultrapanetary Gearbox kit + HD hex motor** | x3 | electronics | £56.93 | <img src="assets/icons/cross.svg" width="16" height="16" alt="No" /> no | core electronics for build (£56.93 x 3) | <img src="assets/icons/cross.svg" width="16" height="16" alt="No" /> no | **£170.79** | — |
+| **Next year registration fee** | x1 | financial | £399.00 | <img src="assets/icons/cross.svg" width="16" height="16" alt="No" /> no | Team entry into FTC 2027-2028 | <img src="assets/icons/cross.svg" width="16" height="16" alt="No" /> no | **£399.00** | — |
+| **Unxepected costs** | — | contingency | — | <img src="assets/icons/cross.svg" width="16" height="16" alt="No" /> no | Emergency funding | <img src="assets/icons/cross.svg" width="16" height="16" alt="No" /> no | **£500.00** | — |
 | **TOTAL** | | | | | | | **£1,853.04** | |
 
 <br/>
 
-### 📊 Financial Breakdown
+### <img src="assets/icons/chart.svg" width="22" height="22" alt="Chart" /> Financial Breakdown
 
 | Category | Status | Total (GBP) |
 | :--- | :---: | :---: |
-| **Covered Grants & Donations** (FIRSTUK, College, iFixit) | ✅ Covered | **£593.87** |
-| **Sensors & Electronics We Need** | ❌ Still Needed | **£494.33** |
-| **Hardware & Gearboxes We Need** | ❌ Still Needed | **£382.87** |
-| **Next Year Registration Fee** | ❌ Still Needed | **£399.00** |
-| **Emergency Reserve / Unexpected Costs** | ❌ Still Needed | **£500.00** |
+| **Covered Grants & Donations** (FIRSTUK, College, iFixit) | <img src="assets/icons/check.svg" width="16" height="16" alt="Covered" /> Covered | **£593.87** |
+| **Sensors & Electronics We Need** | <img src="assets/icons/cross.svg" width="16" height="16" alt="Still Needed" /> Still Needed | **£494.33** |
+| **Hardware & Gearboxes We Need** | <img src="assets/icons/cross.svg" width="16" height="16" alt="Still Needed" /> Still Needed | **£382.87** |
+| **Next Year Registration Fee** | <img src="assets/icons/cross.svg" width="16" height="16" alt="Still Needed" /> Still Needed | **£399.00** |
+| **Emergency Reserve / Unexpected Costs** | <img src="assets/icons/cross.svg" width="16" height="16" alt="Still Needed" /> Still Needed | **£500.00** |
 | **TOTAL WE NEED TO RAISE** | **Target Goal** | **£1,853.04** |
+
+---
+
+<!-- SECTION HEADER: CURRENT EXPENDITURES -->
+<img src="https://capsule-render.vercel.app/api?type=rect&color=1a1a1a&height=45&text=CURRENT%20EXPENDITURES&fontSize=18&fontColor=FFD700&stroke=FFD700&strokeWidth=1" width="100%" alt="Current Expenditures Section" />
+
+<br/>
+
+### <img src="assets/icons/spending.svg" width="22" height="22" alt="Spending" /> What We've Spent So Far
+
+Here's everything the team has actually paid out so far this season:
+
+| Item | Category | Amount Paid (GBP) | Paid By | Notes |
+| :--- | :--- | :---: | :--- | :--- |
+| **BIOBUZZ 2026–2027 Sign-Up Fee** | Registration | **£399.00** | Engineering Dept. | Official FTC season entry fee |
+| **Extra Zip Ties** | Consumables | **£0.99** | Team member | Cable management & quick fixes |
+| **TOTAL SPENT TO DATE** | | **£399.99** | | *£399.00 covered / £0.99 out of pocket* |
 
 ---
 
@@ -85,10 +102,10 @@ If you or your company would like to help support our rookie season, here's how 
 
 | Tier | Amount | What You Get |
 | :--- | :--- | :--- |
-| **🥇 Gold Partner** | **£1,000+** | Big logo on our robot, pit display, team shirts, social media shoutouts, and main spot in our Engineering Portfolio! |
-| **🥈 Silver Sponsor** | **£500 – £999** | Medium logo on our robot frame, pit display, team shirts, and project README. |
-| **🥉 Bronze Sponsor** | **£150 – £499** | Small logo on pit display, team shirts, and README shoutout. |
-| **🛠️ Hardware Supporter** | **Tools / Parts** | Pit display logo, social media shoutout, and big thanks in our docs! |
+| <img src="assets/icons/medal-gold.svg" width="18" height="18" alt="Gold" /> **Gold Partner** | **£1,000+** | Big logo on our robot, pit display, team shirts, social media shoutouts, and main spot in our Engineering Portfolio! |
+| <img src="assets/icons/medal-silver.svg" width="18" height="18" alt="Silver" /> **Silver Sponsor** | **£500 – £999** | Medium logo on our robot frame, pit display, team shirts, and project README. |
+| <img src="assets/icons/medal-bronze.svg" width="18" height="18" alt="Bronze" /> **Bronze Sponsor** | **£150 – £499** | Small logo on pit display, team shirts, and README shoutout. |
+| <img src="assets/icons/tools.svg" width="18" height="18" alt="Hardware Supporter" /> **Hardware Supporter** | **Tools / Parts** | Pit display logo, social media shoutout, and big thanks in our docs! |
 
 ---
 
@@ -99,9 +116,9 @@ If you or your company would like to help support our rookie season, here's how 
 
 Huge thanks to the legends supporting us so far:
 
-* 🇬🇧 **FIRSTUK** – Provided our official FTC Starter Kit bursary!
-* 🎓 **Pembrokeshire College Engineering Dept.** – Covered our £399 FTC registration fee and gave us workspace!
-* 🛠️ **[iFixIT](https://www.ifixit.com/)** – Donated £194.87 worth of awesome precision repair tools and driver kits!
+* <img src="assets/icons/uk-flag.svg" width="18" height="18" alt="UK" /> **FIRSTUK** – Provided our official FTC Starter Kit bursary!
+* <img src="assets/icons/college.svg" width="18" height="18" alt="College" /> **Pembrokeshire College Engineering Dept.** – Covered our £399 FTC registration fee and gave us workspace!
+* <img src="assets/icons/tools.svg" width="18" height="18" alt="Tools" /> **[iFixIT](https://www.ifixit.com/)** – Donated £194.87 worth of awesome precision repair tools and driver kits!
 
 ---
 
@@ -126,14 +143,14 @@ When someone on the team needs a part for the robot, here's how we get it ordere
 
 <br/>
 
-### 📩 Get In Touch!
+### <img src="assets/icons/inbox.svg" width="22" height="22" alt="Get In Touch" /> Get In Touch!
 
 Want to sponsor us, donate parts, or chat about robotics? Drop us an email!
 
-* 💳 **Finance Lead:** Iestyn
-* 📧 **Email:** [oliverlebaigue@gmail.com](mailto:oliverlebaigue@gmail.com)
-* 🏫 **Location:** Pembrokeshire College, Wales, UK
-* 🤖 **FTC Team:** 39068 "Spaghetti code"
+* <img src="assets/icons/finance-lead.svg" width="18" height="18" alt="Finance Lead" /> **Finance Lead:** Iestyn
+* <img src="assets/icons/email.svg" width="18" height="18" alt="Email" /> **Email:** [oliverlebaigue@gmail.com](mailto:oliverlebaigue@gmail.com)
+* <img src="assets/icons/location.svg" width="18" height="18" alt="Location" /> **Location:** Pembrokeshire College, Wales, UK
+* <img src="assets/icons/robot.svg" width="18" height="18" alt="FTC Team" /> **FTC Team:** 39068 "Spaghetti code"
 
 <br/>
 </div>
