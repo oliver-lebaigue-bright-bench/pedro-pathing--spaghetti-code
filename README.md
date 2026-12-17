@@ -98,9 +98,10 @@ TeleOp is mapped for single-driver operation on **Gamepad 1** (`HumanDrivenOpMod
 | `Left Joystick Y` | Drivetrain | Forward / Backward power |
 | `Left Joystick X` | Drivetrain | Steering / Turning power |
 | `Cross (X)` | Intake | Toggle Roller Intake ON / OFF |
-| `Square ([])` | Intake Servo | Toggle Deployment Servo (Up / Down) |
 | `D-Pad Up` | Launcher | Increase Flywheel Speed (`Off` $\rightarrow$ `Low (1500 RPM)` $\rightarrow$ `High (3000 RPM)`) |
 | `D-Pad Down` | Launcher | Decrease Flywheel Speed (`High` $\rightarrow$ `Low` $\rightarrow$ `Off`) |
+| `Left Bumper` | Intake | Decrease Intake vertical position |
+| `Right Bumper` | Intake | Increase Intake vertical position |
 
 ---
 
