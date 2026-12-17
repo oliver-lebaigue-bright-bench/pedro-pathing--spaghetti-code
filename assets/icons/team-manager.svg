@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none">
+  <rect x="1" y="1" width="22" height="22" rx="5.5" fill="#1A1A1A" stroke="#FFD700" stroke-width="1.25"/>
+  <!-- Clipboard body -->
+  <rect x="6" y="6.2" width="12" height="13.2" rx="1.8" fill="#FFD700" fill-opacity="0.14" stroke="#FFD700" stroke-width="1.4"/>
+  <!-- Top clip -->
+  <rect x="9.2" y="4.5" width="5.6" height="2.8" rx="1" fill="#1A1A1A" stroke="#FFD700" stroke-width="1.4"/>
+  <!-- Checklist lines -->
+  <path d="M8.4 11L9.6 12.2L11.6 10" stroke="#00E676" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M13 11.2H15.8" stroke="#E2E8F0" stroke-width="1.4" stroke-linecap="round"/>
+  <path d="M8.4 15L9.6 16.2L11.6 14" stroke="#00E676" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M13 15.2H15.8" stroke="#E2E8F0" stroke-width="1.4" stroke-linecap="round"/>
+</svg>

@@ -32,7 +32,7 @@ This document is our team finance tracker where we keep tabs on what parts we ne
 
 * <img src="assets/icons/finance-lead.svg" width="18" height="18" alt="Finance Lead" /> **Finance Lead:** Iestyn (keeping all our spreadsheet numbers in check!)
 * <img src="assets/icons/mentor.svg" width="18" height="18" alt="Mentors" /> **Mentors:** Alison Whitehurst & Eben Sky
-* <img src="assets/icons/spaghetti.svg" width="18" height="18" alt="Team Manager" /> **Team Manager:** Oliver lebaigue & Eli
+* <img src="assets/icons/team-manager.svg" width="18" height="18" alt="Team Manager" /> **Team Manager:** Oliver lebaigue & Eli
 * <img src="assets/icons/location.svg" width="18" height="18" alt="College" /> **College:** Pembrokeshire College (Wales, UK)
 
 ---
